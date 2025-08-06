@@ -116,7 +116,7 @@ onMounted(() => {
 // Function to handle login (Form 1 submission)
 const handleLogin = () => {
   // Check if the password is correct
-  if (password.value === '310825') {
+  if (password.value === '310725') {
     currentForm.value = 2; // Go to Form 2 (Hey YuE)
     errorMessage.value = ''; // Clear any previous error messages
   } else {
