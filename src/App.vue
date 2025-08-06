@@ -28,12 +28,12 @@
 
       <!-- Form 2: Hey YuE Card -->
       <div v-else-if="currentForm === 2" class="text-center">
-        <h2 class="text-4xl font-extrabold text-purple-800 mb-4 animate-fade-in">Kim Houn❤️</h2>
+        <h2 class="text-4xl font-extrabold text-purple-800 mb-4 animate-fade-in">Man sreyAem❤️</h2>
         <p class="text-gray-600 text-lg mb-2 animate-fade-in delay-100">
           ថ្ងៃនេះ: {{ currentDisplayDateTime }}
         </p> <!-- Current Date and Time -->
         <p class="text-gray-600 text-lg mb-6 animate-fade-in delay-100">
-          ចាប់ពីថ្ងៃស្រលាញ់គ្នា 20/12/2021 បាន {{ daysSinceLoveDate }} ថ្ងៃ
+          ចាប់ពីថ្ងៃស្រលាញ់គ្នា 31/07/2025 បាន {{ daysSinceLoveDate }} ថ្ងៃ
         </p> <!-- Days since 20/12/2021 -->
         <div class="mb-8 flex justify-center animate-fade-in delay-200">
           <img
@@ -64,7 +64,7 @@
       <div v-else-if="currentForm === 3" class="text-center">
         <h2 class="text-4xl font-extrabold text-pink-700 mb-4 animate-fade-in">My Princess❤️</h2>
         <p class="text-gray-700 text-xl mb-8 leading-relaxed animate-fade-in delay-100" style="white-space: pre-wrap;">
-          ជូនចំពោះព្រះនាងរបស់បង បងដឹងថាបងមិនមែនជាមនុស្សប្រុសល្អប៉ុន្មានទេតែបងសន្យាថាបងនឹងខំប្រឹងអោយអស់ពីលទ្ធភាពដើម្បីអោយអូនសប្បាយចិត្ត ពេញចិត្តបង១០០%បងស្រឡាញ់អូន Kim Houn❤️
+          ជូនចំពោះព្រះនាងរបស់បង បងដឹងថាបងមិនមែនជាមនុស្សប្រុសល្អប៉ុន្មានទេតែបងសន្យាថាបងនឹងខំប្រឹងអោយអស់ពីលទ្ធភាពដើម្បីអោយអូនសប្បាយចិត្ត ពេញចិត្តបង១០០%បងស្រឡាញ់អូន Man sreyAem❤️
         </p>
         <p class="text-purple-600 text-2xl font-semibold mb-8 animate-fade-in delay-200">❤️B s l o❤️</p>
         <button
@@ -102,7 +102,7 @@ const updateDateTimeAndDays = () => {
   currentDisplayDateTime.value = `${day}/${month}/${year} ${hours}:${minutes}:${seconds}`;
 
   // Calculate days since 20/12/2021
-  const loveDate = new Date('2021-12-20T00:00:00'); // Use ISO format for consistent parsing
+  const loveDate = new Date('2025-07-31T00:00:00'); // Use ISO format for consistent parsing
   const timeDiff = Math.abs(now.getTime() - loveDate.getTime()); // Difference in milliseconds
   daysSinceLoveDate.value = Math.floor(timeDiff / (1000 * 60 * 60 * 24)); // Convert to days
 };
@@ -116,7 +116,7 @@ onMounted(() => {
 // Function to handle login (Form 1 submission)
 const handleLogin = () => {
   // Check if the password is correct
-  if (password.value === '201221') {
+  if (password.value === '310825') {
     currentForm.value = 2; // Go to Form 2 (Hey YuE)
     errorMessage.value = ''; // Clear any previous error messages
   } else {
